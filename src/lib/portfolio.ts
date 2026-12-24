@@ -2,6 +2,7 @@ import { Bot, Plug, Layers, Database, Sparkles, MonitorSmartphone } from "lucide
 import automateImage from '@/assets/automate-team-clean.png';
 import smarterappImage from '@/assets/smarterapp-application.png';
 import adpImage from '@/assets/adp-team.jpeg';
+import portraitImage from '@/assets/joao-yonea-portrait.jpeg';
 
 export const profile = {
   location: "São Paulo, Brazil",
@@ -10,6 +11,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/joao-yonea",
   github: "https://github.com/jlyonea",
   cvUrl: "joao-yonea-cv.pdf",
+  portrait: portraitImage,
+  portraitAlt: "Portrait of João Yonea",
 };
 
 export const services = [
