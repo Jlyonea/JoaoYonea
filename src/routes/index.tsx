@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { ArrowDown, ArrowUpRight, Plus, Minus, Mail, Linkedin, Github, MapPin, Languages, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { PageMotion, SkillsGroupRows, WorkSequence } from '@/components/portfolio-motion';
+import { HeroBackdrop } from '@/components/hero-backdrop';
 import { ProjectFlow } from '@/components/project-flow';
 import { services, career, projects, profile } from '@/lib/portfolio';
 
@@ -40,10 +41,11 @@ function Project({ project, index }: { project: typeof projects[number]; index: 
 function Index() {
   return <main className="font-sans">
     <PageMotion />
+    <HeroBackdrop />
     <header className="site-header"><a href="#top" className="wordmark">JY<span className="text-primary">.</span></a><nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#career">Experience</a><Button asChild variant="link" className="contact-nav"><a href="mailto:jlyonea@hotmail.com">Let’s talk <ArrowUpRight /></a></Button></nav></header>
     <section id="top" className="intro page-width">
       <div className="intro-kicker"><span className="status-dot" /> FULL-STACK SOFTWARE DEVELOPER · 5+ YEARS OF EXPERIENCE</div>
-      <div className="intro-heading"><h1>João<br /><span className="text-primary">Yonea<span className="text-foreground">.</span></span></h1><div className="intro-portrait"><img src={profile.portrait} alt={profile.portraitAlt} width={640} height={640} fetchPriority="high" /></div></div>
+      <div className="intro-heading"><h1>João<br /><span className="text-primary">Yonea<span className="text-foreground">.</span></span></h1><div className="intro-portrait"><img src={profile.portrait} alt={profile.portraitAlt} width={720} height={720} fetchPriority="high" /></div></div>
       <div className="intro-bottom"><div><p className="intro-title">Full-stack .NET developer.<br />I deliver end to end.</p><p className="intro-copy">Web applications, APIs, RPA robots, desktop and mobile software and AI workflows — from understanding the demand to production and maintenance.</p></div><div className="intro-actions"><Button asChild className="work-link"><a href={profile.cvUrl} download>Download CV <Download /></a></Button><div className="intro-links"><Button asChild variant="outline" size="icon" className="intro-icon" title="LinkedIn"><a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin /></a></Button><Button asChild variant="outline" size="icon" className="intro-icon" title="GitHub"><a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon" className="intro-icon" title="Send an email"><a href={`mailto:${profile.email}`} aria-label="Send an email"><Mail /></a></Button></div></div></div>
       <div className="intro-foot"><span className="intro-facts"><span><MapPin size={13} />{profile.location}</span><span><Languages size={13} />{profile.english}</span></span><span>SELECTED WORK BELOW <ArrowDown size={13} /></span></div>
     </section>
