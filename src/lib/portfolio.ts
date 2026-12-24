@@ -57,7 +57,7 @@ export const projects = [
   },
 ];
 
-const extraSkills = ["APIs", "React", "Azure Database"];
+const extraSkills = ["APIs", "React", "Azure Database", "RAG"];
 
 export const skills = [...new Set([...career.flatMap((entry) => entry.skills), ...projects.flatMap((entry) => entry.skills ?? []), ...extraSkills])];
 
@@ -68,7 +68,7 @@ const skillGroupDefinitions = [
   { name: "Automation", tools: ["Selenium", "Browser automation"] },
   { name: "Mobile", tools: [".NET MAUI", "Google Firebase"] },
   { name: "Cloud & DevOps", tools: ["Azure DevOps", "CI/CD"] },
-  { name: "AI", tools: ["Azure AI", "Claude", "Copilot"] },
+  { name: "AI", tools: ["Azure AI", "Claude", "Copilot", "RAG"] },
 ];
 
 const groupedTools = skillGroupDefinitions.flatMap((group) => group.tools);
